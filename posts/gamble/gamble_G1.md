@@ -10,5 +10,6 @@ category: "ギャンブル"
 * [マイルチャンピオンシップ　-Mile Championship-](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-11-22-0001.html)
 * [ジャパンカップ　-Japan Cup-](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-11-29-0001.html)
 * [チャンピオンズカップ-Champions Cup-](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-06-0001.html)
+* 阪神JF -Hansin Juvenile Fillys-
 * [有馬記念（予定） -Arima Kinen(The Grand Prix)-](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-27-0001.html)
 
