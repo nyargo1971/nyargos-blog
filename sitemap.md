@@ -2,7 +2,7 @@
 
 ・新着記事(NEWS)
 * [2026/12/27　有馬記念　展望（予定）](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-27-0001.html)
-* [2026/12/13　阪神JF　予想](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-13-0002.html)
+* [2026/12/20　朝日杯FS　予想](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-20-0002.html)
 
 ・おすすめ(PICKUP)
 <p>　作成中…</p>
@@ -15,6 +15,7 @@
 
 GitHubへの引っ越し後の記事一覧です。
 * [2026/09/23　引っ越ししてきました](https://nyargo1971.github.io/nyargos-blog/README.html)
+* [2026/12/13　阪神JF　予想](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-13-0002.html)
 * [2026/12/06　チャンピオンズカップ　予想](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-06-0002.html)
 * [2026/12/06　チャンピオンズカップ　展望](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-06-0001.html)
 * [2026/11/30　AIの未来像に関するNHKドキュメンタリーを観て雑感](https://nyargo1971.github.io/nyargos-blog/posts/pc/2026-11-30-0001.html)
