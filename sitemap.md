@@ -1,7 +1,7 @@
 ﻿## サイトマップ（移行後のリンク：ぼちぼち作成中）
 
 ・新着記事(NEWS)
-* [2026/12/27　有馬記念　展望（予定）](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-27-0001.html)
+* [2026/12/27　有馬記念　展望](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-27-0001.html)
 * [2026/12/27　有馬記念　予想](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2026-12-27-0002.html)
 
 ・おすすめ(PICKUP)
