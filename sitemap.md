@@ -1,11 +1,13 @@
 ﻿## サイトマップ（移行後のリンク：ぼちぼち作成中）
 
 ・新着記事(NEWS)
-* [2026/12/27　Windows 11でCanon TS5030の純正プリンタードライバーが使えなくなった件](https://nyargo1971.github.io/nyargos-blog/posts/pc/2026-12-27-0001.html)
+
+* [2027/01/04　東西金杯　展望](https://nyargo1971.github.io/nyargos-blog/posts/gamble/2027-01-04-0001.html)
 
 ・おすすめ(PICKUP)
-<p>　作成中…</p>
-<p>　それなりにアクセス数が多いページやＩＮＤＥＸです</p>
+
+それなりにアクセス数が多いページやＩＮＤＥＸです。
+
 * [日本の競馬 INDEX](posts/gamble/gamble_G1.html)
 * [USB対応 将棋GUI + やねうら王（NNUE）導入手順 For Windows](posts/pc/2025-12-30-1159.html)
 * [大和証券ログインで困ったグチver2026](posts/gamble/2026-10-28-0001.html)
@@ -40,6 +42,7 @@ GitHubへの引っ越し後の記事一覧です。
 
 #### PC関係
 
+* [2026/12/27　Windows 11でCanon TS5030の純正プリンタードライバーが使えなくなった件](https://nyargo1971.github.io/nyargos-blog/posts/pc/2026-12-27-0001.html)
 * [2026/11/30　AIの未来像に関するNHKドキュメンタリーを観て雑感](https://nyargo1971.github.io/nyargos-blog/posts/pc/2026-11-30-0001.html)
 
 
